@@ -1,0 +1,5 @@
+Change,Customers,FutureHighValuePct,Recency,Frequency,Monetary,ProductDiversity,AvgBasketUnits
+Higher spend to Higher spend,1103,44.786944696282866,23,5,1737.08,70,208
+Higher spend to Lower spend,50,8,17,3,463.26,12,68
+Lower spend to Higher spend,265,20.37735849056604,76,2,921.28,61,301.5
+Lower spend to Lower spend,1895,6.121372031662269,126,1,290.2,17,112

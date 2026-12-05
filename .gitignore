@@ -1,0 +1,5 @@
+.DS_Store
+*/.DS_Store
+data/raw/Online Retail.csv
+*/.Rhistory
+*/.RDataTmp

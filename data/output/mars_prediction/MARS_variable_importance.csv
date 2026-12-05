@@ -1,0 +1,8 @@
+"FeatureSet","Specification","Variable","nsubsets","gcv","rss"
+"RFM","RFM_sqrt_backward_d2_p2","Monetary_sqrt",6,100,100
+"RFM","RFM_sqrt_backward_d2_p2","Recency_sqrt",4,16.9988383517329,19.724829141664
+"RFM","RFM_sqrt_backward_d2_p2","Frequency_sqrt",3,10.1146380159523,13.3924611833005
+"ERFM","ERFM_raw_backward_d1_p3","Monetary_raw",5,100,100
+"ERFM","ERFM_raw_backward_d1_p3","ProductDiversity_raw",4,11.8751111746579,16.4600389417153
+"ERFM","ERFM_raw_backward_d1_p3","Frequency_raw",2,7.04155721639845,10.7088749743886
+"ERFM","ERFM_raw_backward_d1_p3","AvgBasketUnits_raw",2,4.49435513907613,9.27625538872887
